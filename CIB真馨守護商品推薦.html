@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>真馨守護防癌終身健康保險｜商品推薦</title>
+<style>
+:root{
+  --rose:#c2507a; --rose-d:#9c3560; --rose-l:#fbe9f0; --plum:#4a2a45;
+  --ink:#2d2430; --muted:#6f6470; --line:#eaddE4; --bg:#fdf8fa; --card:#fff;
+  --gold:#b98a3e; --ok:#2f7d6b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+header.hero{background:linear-gradient(150deg,#4a2a45 0%,#7d3a62 55%,#c2507a 100%);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
+header.hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.07)}
+.tag{display:inline-block;font-size:13px;letter-spacing:.08em;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:99px;margin-bottom:14px}
+.hero h1{font-size:34px;line-height:1.3;margin:0 0 6px;font-weight:700}
+.hero .sub{font-size:15px;opacity:.85;margin:0 0 22px}
+.hero p.lead{font-size:18px;margin:0;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:#fff;color:var(--plum);font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px}
+nav.toc{position:sticky;top:0;z-index:10;background:rgba(253,248,250,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-top:10px;padding-bottom:10px}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:14px}
+nav.toc a:hover{color:var(--rose)}
+section{padding:40px 0 8px}
+h2{font-size:24px;margin:0 0 6px;color:var(--plum)}
+h2 small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px;box-shadow:0 2px 10px rgba(74,42,69,.04)}
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.hl{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.hl .num{font-size:26px;font-weight:700;color:var(--rose)}
+.hl .num em{font-style:normal;font-size:15px;color:var(--muted);font-weight:500}
+.hl h3{margin:4px 0 4px;font-size:17px}
+.hl p{margin:0;font-size:14px;color:var(--muted)}
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field label{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.field select,.field input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.field input[type=range]{padding:0;accent-color:var(--rose)}
+.amt{font-weight:700;color:var(--rose)}
+.checks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px;font-size:14px}
+.checks label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.checks input{accent-color:var(--rose);width:17px;height:17px}
+.result{margin-top:18px;background:var(--rose-l);border-radius:14px;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.result div span{display:block;font-size:13px;color:var(--muted)}
+.result div b{font-size:22px;color:var(--plum)}
+.result div b.big{font-size:28px;color:var(--rose-d)}
+.warn{color:#a33;font-size:14px;margin-top:10px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600;background:#faf3f6}
+td.money{text-align:right;font-weight:700;color:var(--plum);white-space:nowrap}
+td .note{display:block;font-size:13px;color:var(--muted);font-weight:400}
+.ramp{display:flex;align-items:flex-end;gap:10px;height:140px;margin-top:16px;padding:0 4px}
+.ramp div{flex:1;background:linear-gradient(180deg,var(--rose) 0%,#e48aae 100%);border-radius:8px 8px 0 0;position:relative;min-height:6px}
+.ramp div span{position:absolute;top:-22px;left:0;right:0;text-align:center;font-size:13px;font-weight:700;color:var(--rose-d)}
+.ramp-lbl{display:flex;gap:10px;padding:6px 4px 0;font-size:12px;color:var(--muted)}
+.ramp-lbl span{flex:1;text-align:center}
+/* story */
+.story{border-left:4px solid var(--rose);padding:4px 0 4px 16px;margin:18px 0}
+.story h4{margin:0 0 4px;font-size:16px}
+.story p{margin:0;font-size:15px;color:var(--muted)}
+.story .pay{font-size:20px;font-weight:700;color:var(--rose-d);margin-top:4px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:10px}
+summary{cursor:pointer;font-weight:600;color:var(--plum)}
+ul.cols{columns:2;column-gap:24px;padding-left:20px;margin:10px 0 0;font-size:14px}
+ul.cols li{break-inside:avoid;margin-bottom:4px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.rules div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.rules b{display:block;color:var(--plum);margin-bottom:2px}
+.rules p{margin:0;font-size:14px;color:var(--muted)}
+.notice li{font-size:14px;color:var(--muted);margin-bottom:6px}
+.notice li b{color:var(--ink)}
+.agent{background:linear-gradient(150deg,#4a2a45,#7d3a62);color:#fff;border-radius:18px;padding:26px;margin-top:18px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.agent h3{margin:0;font-size:20px}
+.agent p{margin:2px 0 0;opacity:.85;font-size:14px}
+.agent a{background:#fff;color:var(--plum);text-decoration:none;font-weight:700;padding:10px 20px;border-radius:99px}
+footer{font-size:12px;color:var(--muted);padding:30px 0 50px;line-height:1.8}
+/* benefit cards */
+.blist{display:grid;gap:10px;margin-top:16px}
+.bi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.bh{display:flex;flex-direction:column;gap:2px}
+.bh b{font-size:16px;color:var(--plum)}
+.bm{font-size:19px;font-weight:700;color:var(--rose-d)}
+.bm .note{display:block;font-size:13px;color:var(--muted);font-weight:500}
+.bi p{margin:6px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 14px}
+  header.hero{padding:32px 0 36px}
+  .hero h1{font-size:28px}
+  .hero p.lead{font-size:16px}
+  .chips span{font-size:13px;padding:5px 11px}
+  nav.toc a{font-size:15px;padding:4px 0}
+  section{padding:30px 0 4px}
+  h2{font-size:22px}
+  .card{padding:16px;border-radius:14px}
+  .hl-grid{grid-template-columns:1fr;gap:10px}
+  .hl{padding:15px}
+  .calc{grid-template-columns:1fr;gap:12px}
+  .field select{height:50px;font-size:17px}
+  .field input[type=range]{height:36px}
+  .checks{flex-direction:column;gap:12px}
+  .checks label{font-size:16px;padding:4px 0}
+  .checks input{width:22px;height:22px}
+  .result{grid-template-columns:1fr 1fr;padding:14px;gap:14px}
+  .result div:first-child{grid-column:1/-1}
+  .result div b{font-size:18px}
+  .result div b.big{font-size:26px}
+  ul.cols{columns:1}
+  details{padding:16px}
+  summary{font-size:16px;padding:2px 0}
+  .rules{grid-template-columns:1fr 1fr;gap:10px}
+  .story .pay{font-size:19px}
+  table{font-size:15px}
+  th,td{padding:10px 6px}
+  .ramp{gap:6px}
+  .ramp div span{font-size:11px}
+  footer{font-size:12px}
+}
+@media print{nav.toc{display:none} body{background:#fff}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">女性專屬・防癌終身・外溢機制</span>
+    <h1>真馨守護<br>防癌終身健康保險</h1>
+    <p class="sub">富邦人壽真馨守護防癌終身健康保險（CIB）</p>
+    <p class="lead">專為女性設計的癌症保障：重度癌症一次給付，乳癌、子宮頸癌、卵巢癌等女性特定癌症再加碼；沒用到的保障，身故或 95 歲時也能拿回保費 1.06 倍。</p>
+    <div class="chips"><span>重度癌症最高 保額×1.5</span><span>保費總和×1.06 回饋</span><span>重度癌症豁免保費</span><span>保障終身</span></div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#why">商品亮點</a><a href="#calc">保費試算</a><a href="#benefit">保障一覽</a><a href="#case">理賠情境</a><a href="#detail">特定項目</a><a href="#rules">投保規則</a><a href="#notice">注意事項</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="why">
+  <h2>為什麼推薦這張保單<small>女性最在意的風險，一張保單照顧到</small></h2>
+  <div class="hl-grid">
+    <div class="hl"><div class="num">×1.5 <em>保額</em></div><h3>女性特定癌症加碼</h3><p>罹患乳癌、子宮頸癌、卵巢癌、子宮體癌、皮膚癌等 11 項特定癌症（重度），除了重度癌症保險金，第 6 保單年度起再加給 50% 保額。</p></div>
+    <div class="hl"><div class="num">一次 <em>給付</em></div><h3>重度癌症一筆金</h3><p>確診重度癌症，自第 2 保單年度起給付保險金額（或保費總和 1.06 倍，取高者），可自由運用在標靶、免疫治療或收入補貼。</p></div>
+    <div class="hl"><div class="num">免繳 <em>後續保費</em></div><h3>豁免保險費</h3><p>繳費期間確診重度癌症，或意外致一至六級失能，之後的保費都不用繳，保障照樣有效。</p></div>
+    <div class="hl"><div class="num">×1.06 <em>保費總和</em></div><h3>保費不白繳</h3><p>身故或 95 歲仍生存，給付年繳保費總和 1.06 倍，扣除已領的各項保險金後的餘額。</p></div>
+    <div class="hl"><div class="num">2% <em>保額</em></div><h3>女性特定手術</h3><p>更年期常見的尿失禁、骨盆底鬆弛等 14 項手術，給付保額 2%（限 1 次）。</p></div>
+    <div class="hl"><div class="num">10% <em>保額</em></div><h3>特定傷病</h3><p>意外造成嚴重頭部創傷，或 20% 以上三度燒燙傷，給付保額 10%（限 1 次）。</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <b style="color:var(--plum)">外溢機制：每年做健檢，保費再省 1%</b>
+    <p style="margin:6px 0 0;font-size:15px;color:var(--muted)">繳費期間每年在指定期間內做一次健康檢查（含身高、體重、血壓、血糖、血脂），把報告交給保險公司，下一年度續期保費就打 99 折。可以和轉帳或信用卡繳費的 1% 折扣一起用，最多省 2%。保險年齡 18 歲起適用；已豁免保費的保單不適用。</p>
+  </div>
+</section>
+
+<section id="calc">
+  <h2>保費試算<small>選擇年齡、繳費年期與保額，下方保障一覽會跟著更新</small></h2>
+  <div class="card">
+    <div class="calc">
+      <div class="field"><label for="age">投保年齡（保險年齡）</label><select id="age"></select></div>
+      <div class="field"><label for="term">繳費年期</label><select id="term"><option value="10">10 年期</option><option value="20" selected>20 年期</option><option value="30">30 年期</option></select></div>
+      <div class="field" style="grid-column:1/-1"><label for="sa">保險金額：<span class="amt" id="saLbl">100 萬元</span></label><input type="range" id="sa" min="50" max="500" step="10" value="100"></div>
+      <div class="field"><label for="mode">繳別</label><select id="mode"><option value="1">年繳</option><option value="0.52">半年繳</option><option value="0.262">季繳</option><option value="0.088">月繳</option></select></div>
+      <div class="field"><label>&nbsp;</label>
+        <div class="checks" style="padding-top:8px">
+          <label><input type="checkbox" id="d1" checked>轉帳／信用卡 1%</label>
+          <label><input type="checkbox" id="d2">健康檢查 1%</label>
+        </div>
+      </div>
+    </div>
+    <div class="result">
+      <div><span>首期保費（每期）</span><b class="big" id="rFirst">—</b></div>
+      <div><span>第 2 年起每期（含健檢折扣）</span><b id="rRenew">—</b></div>
+      <div><span>換算每月約</span><b id="rMonth">—</b></div>
+      <div><span>繳費期滿約繳總額</span><b id="rTotal">—</b></div>
+    </div>
+    <div class="warn" id="ageWarn" hidden></div>
+    <p style="font-size:13px;color:var(--muted);margin:12px 0 0">保險年齡：以足歲計算，未滿一歲的零頭超過 6 個月加一歲。試算以標準體費率計算，健檢折扣自第 2 保單年度起、每年符合條件才適用。實際保費以保險公司核保結果為準。</p>
+  </div>
+</section>
+
+<section id="benefit">
+  <h2>保障一覽<small id="benefitSub">以 30 歲、保額 100 萬元、20 年期試算</small></h2>
+  <div class="blist" id="bTable"></div>
+
+  <div class="card">
+    <b style="color:var(--plum)">女性特定癌症（重度）加碼：保單年度越久，加碼越多</b>
+    <p style="margin:4px 0 0;font-size:14px;color:var(--muted)">第 2 保單年度起確診，加碼比例逐年提高，第 6 年起達保額 50%。</p>
+    <div class="ramp" id="ramp"></div>
+    <div class="ramp-lbl"><span>第2年</span><span>第3年</span><span>第4年</span><span>第5年</span><span>第6年起</span></div>
+  </div>
+
+  <div class="card" style="padding:8px 14px">
+    <p style="margin:12px 4px 4px;font-weight:600;color:var(--plum)">身故保險金／祝壽保險金（未曾申領其他保險金時）</p>
+    <table><thead><tr><th>時間點</th><th style="text-align:right">給付金額</th></tr></thead><tbody id="dTable"></tbody></table>
+    <p style="font-size:13px;color:var(--muted);margin:8px 4px 12px">＝年繳保險費總和×1.06，扣除已申領的癌症、特定手術、特定傷病保險金後的餘額。年繳保險費總和以標準體年繳費率計算，不扣除折扣。</p>
+  </div>
+</section>
+
+<section id="case">
+  <h2>理賠情境<small>30 歲富小姐，保額 100 萬元，20 年期，年繳 29,300 元（轉帳實繳 29,007 元）</small></h2>
+  <div class="card">
+    <div class="story">
+      <h4>36 歲｜投保第 6 年，確診第二期乳癌</h4>
+      <p>首次罹患癌症（重度）保險金 100 萬元＋特定癌症（重度）保險金 100 萬×50%＝50 萬元，之後的保費全部豁免。</p>
+      <div class="pay">理賠合計 150 萬元</div>
+    </div>
+    <div class="story">
+      <h4>60 歲｜尿失禁，接受陰道懸吊術</h4>
+      <p>屬於特定手術項目，給付 100 萬×2%。</p>
+      <div class="pay">理賠合計 2 萬元</div>
+    </div>
+    <div class="story">
+      <h4>70 歲｜車禍造成嚴重頭部創傷，呈植物人狀態</h4>
+      <p>屬於特定傷病，給付 100 萬×10%。</p>
+      <div class="pay">理賠合計 10 萬元</div>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin:0">以上情境取材自商品 DM 範例，僅供說明。實際理賠依保單條款及保險公司審核結果為準。</p>
+  </div>
+</section>
+
+<section id="detail">
+  <h2>特定項目明細</h2>
+  <details open>
+    <summary>特定癌症（重度）11 項</summary>
+    <ul class="cols">
+      <li>C43 皮膚惡性黑色素瘤</li><li>C44 皮膚之其他及未明示惡性腫瘤</li><li>C50 乳房惡性腫瘤</li><li>C51 外陰惡性腫瘤</li><li>C52 陰道惡性腫瘤</li><li>C53 子宮頸惡性腫瘤</li><li>C54 子宮體惡性腫瘤</li><li>C55 未明示部位子宮惡性腫瘤</li><li>C56 卵巢惡性腫瘤</li><li>C57 其他及未明示女性生殖器官之惡性腫瘤</li><li>C58 胎盤惡性腫瘤</li>
+    </ul>
+  </details>
+  <details>
+    <summary>特定手術 14 項（限給付 1 次）</summary>
+    <ul class="cols">
+      <li>腹式或陰道式會陰尿道懸吊術</li><li>腹式尿失禁手術</li><li>陰道式尿失禁手術（含 Kelly plication）</li><li>陰道懸吊術</li><li>膀胱懸吊術</li><li>KELLY 手術</li><li>尿道人工擴約肌植入術</li><li>（後）腹腔鏡膀胱頸懸吊術</li><li>從腹腔進入陰道固定術</li><li>從陰道進入之陰道固定術</li><li>腹腔鏡陰道懸吊術</li><li>經腹腔之骨盆底重建術</li><li>陰道人工網膜外露修復術</li><li>子宮懸吊術</li>
+    </ul>
+  </details>
+  <details>
+    <summary>特定傷病 2 項（限給付 1 次）</summary>
+    <p style="font-size:14px;color:var(--muted);margin:10px 0 0"><b style="color:var(--ink)">嚴重頭部創傷：</b>意外造成腦部損傷，事故 6 個月後經神經專科醫師認定仍有永久性神經機能缺損，例如植物人狀態、一肢三大關節完全不能活動、兩肢以上障礙致無法自理日常生活（六項 ADLs 中三項以上），或喪失言語或咀嚼機能。酒駕超標所致者除外。<br><b style="color:var(--ink)">嚴重第三度燒燙傷：</b>意外造成三度燒燙傷面積達全身 20% 以上。</p>
+  </details>
+  <details>
+    <summary>癌症分級怎麼看？</summary>
+    <p style="font-size:14px;color:var(--muted);margin:10px 0 0"><b style="color:var(--ink)">初期：</b>原位癌／零期癌、第一期惡性類癌、第二期（含）以下非黑色素瘤皮膚癌。<br><b style="color:var(--ink)">輕度：</b>第一期乳癌、第一期子宮頸癌、第一期大腸直腸癌、邊緣性卵巢癌、甲狀腺微乳頭狀癌（1 公分以下）、第一期黑色素瘤、第一期膀胱乳頭狀癌、第一期前列腺癌、第一期何杰金氏病（10 公分以下）、慢性淋巴性白血病第一、二期。<br><b style="color:var(--ink)">重度：</b>初期與輕度以外的癌症。<br>先領初期／輕度保險金，之後惡化為重度，重度保險金會扣除已領金額後給付差額。</p>
+  </details>
+</section>
+
+<section id="rules">
+  <h2>投保規則</h2>
+  <div class="rules" style="margin-top:16px">
+    <div><b>被保險人</b><p>限女性投保</p></div>
+    <div><b>投保年齡</b><p>10 年期：0–65 歲<br>20 年期：0–55 歲<br>30 年期：0–45 歲</p></div>
+    <div><b>保險金額</b><p>最低 50 萬元，以萬元為單位；本險種累計最高 500 萬元</p></div>
+    <div><b>保險期間</b><p>終身（至 95 歲給付祝壽保險金）</p></div>
+    <div><b>繳別</b><p>年繳、半年繳（×0.52）、季繳（×0.262）、月繳（×0.088）</p></div>
+    <div><b>保費折扣</b><p>轉帳／富邦信用卡／匯款 1%；健康管理折扣 1%</p></div>
+    <div><b>附加服務</b><p>海外急難救助服務（公司無償提供，非契約權利義務）</p></div>
+    <div><b>等待期間</b><p>癌症 90 天、其他 30 天；意外不受限</p></div>
+  </div>
+</section>
+
+<section id="notice">
+  <h2>投保前請務必了解</h2>
+  <div class="card">
+    <ul class="notice" style="padding-left:20px;margin:0">
+      <li><b>等待期間：</b>癌症需在生效日起 90 天後才經病理檢驗確定，才符合給付；等待期間內或停效期間確診者，癌症各項保險金及癌症豁免保費都不給付。</li>
+      <li><b>第 1 保單年度保障較低：</b>第 1 年確診癌症，只給付年繳保費總和的 1.06 倍；特定癌症加碼自第 2 年才開始。</li>
+      <li><b>本保險無解約金：</b>費率已考慮脫退率，中途解約或停繳不會拿回保費，請以長期持有規劃。</li>
+      <li><b>身故保險金可能低於所繳保費：</b>身故給付需扣除已申領的各項保險金，特定條件下可能小於年繳保費總和。</li>
+      <li><b>各項給付有次數限制：</b>初期／輕度、重度、特定癌症、特定手術、特定傷病各限給付 1 次。</li>
+      <li><b>除外責任：</b>故意行為、犯罪、非法用毒所致者，不給付特定手術及特定傷病；美容整型、天生畸形、健檢、一般懷孕分娩（條款列舉情形除外）、不孕症等不給付特定手術。詳見條款第 27–30 條。</li>
+      <li><b>15 歲以下投保：</b>實際年齡滿 15 足歲前身故，改為退還所繳保險費。</li>
+      <li>本保險為不分紅保單；契約撤銷期為收到保單翌日起 10 日內；投保前享有至少 3 日條款審閱期。</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  商品名稱：富邦人壽真馨守護防癌終身健康保險（CIB）｜商品文號：115.10.23 富壽商精字第 1150004472 號函備查｜給付項目：首次罹患癌症（初期）或癌症（輕度）保險金、首次罹患癌症（重度）保險金、首次罹患特定癌症（重度）保險金、特定手術保險金、特定傷病保險金、所繳保險費的退還、身故保險金或喪葬費用保險金、祝壽保險金、豁免保險費。<br>
+  本頁為業務員整理之參考資料，非保險公司官方文件；詳細商品內容、給付條件與除外責任，以投保當時之保單條款及富邦人壽核保、保全規定為準。本商品之預定附加費用率最高 36.00%，最低 20.37%。本商品保險保障部分受「財團法人保險安定基金」之「人身保險安定基金專戶」保障，非存款項目，不受存款保險保障。稅法相關規定或解釋之改變可能影響本險之稅賦優惠。<br>
+  富邦人壽資訊公開說明文件：www.fubon.com/life/｜免費服務及申訴電話：0809-000-550
+</footer>
+
+<script>
+const R={
+ 10:[290,300,305,310,320,325,335,340,345,355,365,375,380,390,395,405,415,420,435,442,450,455,460,465,470,475,485,495,505,516,521,531,541,551,561,571,581,586,596,606,617,627,637,647,657,667,677,687,697,707,718,730,740,750,765,775,790,805,835,855,890,925,960,1000,1045,1095],
+ 20:[150,155,160,165,170,175,177,180,182,185,190,195,200,205,210,215,220,225,233,238,243,248,253,258,263,268,273,278,283,288,293,298,303,314,319,329,334,339,349,354,359,369,374,384,394,404,415,425,440,455,475,500,530,560,595,635],
+ 30:[105,109,112,116,119,123,125,126,128,130,133,137,140,144,147,150,154,158,163,167,172,175,180,183,185,190,195,200,205,210,215,225,235,245,255,265,280,290,300,310,320,325,336,345,355,365]
+};
+const MAXAGE={10:65,20:55,30:45};
+const $=id=>document.getElementById(id);
+const f=n=>Math.round(n).toLocaleString('zh-TW')+' 元';
+const w=n=>{n=Math.round(n);return n%10000===0?(n/10000).toLocaleString('zh-TW')+' 萬元':f(n)};
+const modeName={1:'年繳',0.52:'半年繳',0.262:'季繳',0.088:'月繳'};
+const perYear={1:1,0.52:2,0.262:4,0.088:12};
+
+const ageSel=$('age');
+for(let a=0;a<=65;a++){const o=document.createElement('option');o.value=a;o.textContent=a+' 歲';if(a===30)o.selected=true;ageSel.appendChild(o);}
+
+// premium-sum × 1.06 per 萬, rounded to 0.1 元 as in the DM example
+const x106=(rate,yrs,man)=>Math.round(rate*yrs*1.06*10)/10*man;
+
+function calc(){
+  const age=+ageSel.value, term=+$('term').value, man=+$('sa').value, mode=$('mode').value, fac=+mode;
+  $('saLbl').textContent=man+' 萬元';
+  // valid terms
+  [...$('term').options].forEach(o=>o.disabled=age>MAXAGE[o.value]);
+  const warn=$('ageWarn');
+  if(age>MAXAGE[term]){
+    warn.hidden=false;warn.textContent=`${term} 年期的投保年齡上限為 ${MAXAGE[term]} 歲，請改選較短的繳費年期。`;
+    ['rFirst','rRenew','rMonth','rTotal'].forEach(i=>$(i).textContent='—');
+    $('bTable').innerHTML='';$('dTable').innerHTML='';return;
+  }
+  warn.hidden=true;
+  const rate=R[term][age], annual=rate*man;
+  const per=Math.round(annual*fac);
+  const d1=$('d1').checked?0.01:0, d2=($('d2').checked&&age>=17)?0.01:0;
+  const first=Math.round(per*(1-d1)), renew=Math.round(per*(1-d1-d2));
+  const n=perYear[mode];
+  $('rFirst').textContent=f(first)+' / '+modeName[mode];
+  $('rRenew').textContent=f(renew);
+  $('rMonth').textContent=f(renew*n/12);
+  $('rTotal').textContent=f(first*n+renew*n*(term-1));
+  $('benefitSub').textContent=`以 ${age} 歲、保額 ${man} 萬元、${term} 年期試算（年繳標準體保費 ${f(annual)}）`;
+
+  const SA=man*10000;
+  const y1=x106(rate,1,man);
+  const heavyFull=Math.max(SA,x106(rate,term,man));
+  const rows=[
+   ['首次罹患癌症（初期）或（輕度）','第1年：年繳保費總和×1.06<br>第2年起：保額×10%',`${f(y1)}<span class="note">第2年起 ${w(SA*0.1)}</span>`],
+   ['首次罹患癌症（重度）','第1年：年繳保費總和×1.06<br>第2年起：保額或保費總和×1.06，取高者；已領初期／輕度者扣除差額',`${f(y1)}<span class="note">第2年起 ${w(SA)}${heavyFull>SA?' ～ '+w(heavyFull):''}</span>`],
+   ['首次罹患特定癌症（重度）加碼','第2年起確診，另外再給付；保額×10%～50%',`${w(SA*0.1)} ～ ${w(SA*0.5)}`],
+   ['特定手術（14項，限1次）','當時保額×2%',w(SA*0.02)],
+   ['特定傷病（2項，限1次）','保險事故日保額×10%',w(SA*0.1)],
+   ['身故保險金','年繳保費總和×1.06，扣除已領各項保險金',`${f(y1)} ～ ${f(x106(rate,term,man))}`],
+   ['祝壽保險金（95歲仍生存）','年繳保費總和×1.06，扣除已領各項保險金，給付後契約終止',f(x106(rate,term,man))],
+   ['豁免保險費','繳費期間確診重度癌症，或意外致一至六級失能','後續保費免繳']
+  ];
+  $('bTable').innerHTML=rows.map(r=>`<div class="bi"><div class="bh"><b>${r[0]}</b><span class="bm">${r[2]}</span></div><p>${r[1]}</p></div>`).join('');
+
+  const pts=[1,5,10,term].filter((v,i,a)=>v<=term&&a.indexOf(v)===i);
+  let dr=pts.map(y=>`<tr><td>第 ${y} 保單年度（約 ${age+y-1} 歲）</td><td class="money">${f(x106(rate,y,man))}</td></tr>`).join('');
+  dr+=`<tr><td>繳費期滿後至 95 歲</td><td class="money">${f(x106(rate,term,man))}</td></tr>`;
+  $('dTable').innerHTML=dr;
+
+  $('ramp').innerHTML=[0.1,0.2,0.3,0.4,0.5].map(p=>`<div style="height:${p*200}%"><span>${w(SA*p)}</span></div>`).join('').replace(/height:(\d+(\.\d+)?)%/g,(m,v)=>'height:'+(v*0.95)+'%');
+}
+['age','term','sa','mode','d1','d2'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script>
+</body>
+</html>
